@@ -1,0 +1,6 @@
+{
+  "appId": "com.lekha.feecalc",
+  "appName": "Комиссия",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
